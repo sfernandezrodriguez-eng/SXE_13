@@ -131,6 +131,6 @@ El archivo se entrega en la tarea del aula virtual; no forma parte del repositor
 
 ## 9. Declaración de uso de IA
 
-Se utilizó **GitHub Copilot** como guía de apoyo en los puntos de la práctica que requerían aclaración y para preparar la documentación. Sus respuestas se leyeron y contrastaron con el enunciado de `SXE_UD3_Tarea_13.pdf` y con los datos de la base de Odoo. No se aceptaron sugerencias automáticamente: se conservaron y ajustaron únicamente las que resultaban coherentes con el funcionamiento del sistema y las evidencias disponibles.
+Se utilizó **GitHub Copilot** y **Gemini** como guía de apoyo en los puntos de la práctica que requerían aclaración y para preparar la documentación. Sus respuestas se leyeron y contrastaron con el enunciado de `SXE_UD3_Tarea_13.pdf` y con los datos de la base de Odoo. No se aceptaron sugerencias automáticamente: se conservaron y ajustaron únicamente las que resultaban coherentes con el funcionamiento del sistema y las evidencias disponibles.
 
 Durante la selección de evidencias se descartaron capturas largas o en mosaico que mezclaban varios pasos, imágenes con poca nitidez y capturas cuyos datos no coincidían con lo solicitado. Las capturas descartadas se conservan en `descartadas/`; no se han vuelto a inspeccionar individualmente para esta versión del README, por lo que no se describen aquí contenidos visuales concretos de esos archivos. La memoria se apoya en las capturas seleccionadas y enlazadas en `capturas/`.
